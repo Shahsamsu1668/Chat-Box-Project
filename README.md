@@ -1,0 +1,1 @@
+A simple and interactive Chat Box Web Application that allows users to send and receive messages in a clean and user-friendly interface. This project demonstrates front-end development skills using modern web technologies.
